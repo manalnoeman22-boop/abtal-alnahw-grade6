@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌟 أبطال النحو – الصف السادس الابتدائي | أ/ منال عادل</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* Base Typography & Theme */
+    * { box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(254, 240, 138, 0.55) 0%, transparent 28%),
+        radial-gradient(circle at 88% 12%, rgba(167, 243, 208, 0.55) 0%, transparent 28%),
+        radial-gradient(circle at 80% 85%, rgba(196, 181, 253, 0.50) 0%, transparent 32%),
+        linear-gradient(135deg, #bae6fd 0%, #e0e7ff 48%, #fef3c7 100%);
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    /* Floating decorative background shapes */
+    .float-slow { animation: floatY 5s ease-in-out infinite; }
+    .float-delay { animation: floatY 6.5s ease-in-out infinite 1s; }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(3deg); }
+    }
+
+    /* 3D Cartoon Cards */
+    .card-3d {
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 28px;
+      border: 4px solid #ffffff;
+      box-shadow: 0 12px 0 rgba(55, 48, 163, 0.12), 0 22px 40px rgba(30, 41, 59, 0.10);
+    }
+
+    /* 3D Cartoon Buttons */
+    .btn-3d {
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+    .btn-3d:active:not(:disabled) { transform: translateY(4px); }
+
+    .btn-primary-3d {
+      background: linear-gradient(180deg, #6366f1 0%, #4f46e5 100%);
+      color: #fff;
+      box-shadow: 0 6px 0 #312e81;
+    }
+    .btn-primary-3d:active:not(:disabled) { box-shadow: 0 2px 0 #312e81; }
+
+    .btn-gold-3d {
+      background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
+      color: #451a03;
+      box-shadow: 0 6px 0 #b45309;
+    }
+    .btn-gold-3d:active:not(:disabled) { box-shadow: 0 2px 0 #b45309; }
+
+    .btn-green-3d {
+      background: linear-gradient(180deg, #4ade80 0%, #16a34a 100%);
+      color: #fff;
+      box-shadow: 0 6px 0 #14532d;
+    }
+    .btn-green-3d:active:not(:disabled) { box-shadow: 0 2px 0 #14532d; }
+
+    .btn-light-3d {
+      background: #ffffff;
+      color: #1e293b;
+      border: 2px solid #cbd5e1;
+      box-shadow: 0 5px 0 #cbd5e1;
+    }
+    .btn-light-3d:active:not(:disabled) { box-shadow: 0 1px 0 #cbd5e1; }
+
+    /* Option Buttons */
+    .option-btn {
+      width: 100%;
+      text-align: right;
+      padding: 15px 18px;
+      border-radius: 18px;
+      border: 3px solid #cbd5e1;
+      background: #f8fafc;
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: #1e293b;
+      box-shadow: 0 5px 0 #cbd5e1;
+      transition: all 0.15s ease;
+      cursor: pointer;
+    }
+    .option-btn:hover:not(:disabled) {
+      border-color: #4f46e5;
+      background: #eef2ff;
+      transform: translateY(-2px);
+    }
+    .option-btn.correct {
+      background: #d1fae5 !important;
+      border-color: #10b981 !important;
+      color: #065f46 !important;
+      box-shadow: 0 5px 0 #059669 !important;
+    }
+    .option-btn.wrong {
+      background: #fee2e2 !important;
+      border-color: #ef4444 !important;
+      color: #991b1b !important;
+      box-shadow: 0 5px 0 #dc2626 !important;
+    }
+
+    /* Screens */
+    .screen { display: none; animation: popIn 0.3s ease; }
+    .screen.active { display: block; }
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.98) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    /* Confetti */
+    .confetti-piece {
+      position: fixed;
+      top: -12px;
+      z-index: 9999;
+      pointer-events: none;
+      animation: fallDown linear forwards;
+    }
+    @keyframes fallDown {
+      to { transform: translateY(105vh) rotate(720deg); opacity: 0; }
+    }
+
+    /* Landscape PDF Certificate Printing */
+    @media print {
+      @page { size: landscape; margin: 8mm; }
+      body { background: #fff !important; }
+      body * { visibility: hidden; }
+      #certArea, #certArea * { visibility: visible; }
+      #certArea {
+        position: fixed;
+        inset: 0;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body class="p-3 sm:p-5">
+
+  <!-- Decorative Floating Icons -->
+  <div class="fixed top-6 left-6 text-4xl opacity-40 pointer-events-none float-slow hidden md:block">⭐</div>
+  <div class="fixed bottom-10 left-10 text-5xl opacity-35 pointer-events-none float-delay hidden md:block">📚</div>
+  <div class="fixed top-24 right-6 text-4xl opacity-35 pointer-events-none float-delay hidden md:block">☁️</div>
+  <div class="fixed bottom-12 right-10 text-4xl opacity-40 pointer-events-none float-slow hidden md:block">🏆</div>
+
+  <div class="max-w-4xl mx-auto relative z-10">
+    <!-- Top Bar -->
+    <header class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div class="flex items-center gap-2 bg-white/95 px-4 py-2 rounded-full border-2 border-white shadow-md">
+        <span class="text-2xl">🌟</span>
+        <span class="font-black text-indigo-900 text-sm sm:text-base">أبطال النحو – الصف السادس الابتدائي</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" id="soundToggle" onclick="toggleSound()" class="btn-3d btn-light-3d px-3 py-2 rounded-xl font-extrabold text-xs sm:text-sm">
+          🔊 الصوت: يعمل
+        </button>
+        <button type="button" onclick="openTeacherLogin()" class="btn-3d btn-light-3d px-3 py-2 rounded-xl font-extrabold text-xs sm:text-sm">
+          🔐 لوحة المعلمة
+        </button>
+        <a href="https://wa.me/201033445583?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%D8%A9%20%D9%85%D9%86%D8%A7%D9%84%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A3%D8%A8%D8%B7%D8%A7%D9%84%20%D8%A7%D9%84%D9%86%D8%AD%D9%88" target="_blank" class="btn-3d btn-green-3d px-3 py-2 rounded-xl font-extrabold text-xs sm:text-sm inline-flex items-center gap-1">
+          تواصل مع المعلمة 💬
+        </a>
+      </div>
+    </header>
+
+    <!-- ==================== SCREEN 1: WELCOME ==================== -->
+    <section id="screenWelcome" class="screen active card-3d p-5 sm:p-8">
+      <div class="text-center mb-6">
+        <div class="w-28 h-28 mx-auto mb-3 rounded-full bg-amber-100 border-4 border-amber-400 shadow-lg flex items-center justify-center text-6xl float-slow">
+          🧑‍🎓
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-black text-indigo-900 mb-2">
+          🌟 أبطال النحو – الصف السادس الابتدائي
+        </h1>
+        <p class="text-slate-600 font-bold text-sm sm:text-base">
+          اختبار اللغة العربية – النحو – الفصل الدراسي الأول 2025/2026
+        </p>
+        <div class="inline-flex flex-wrap items-center justify-center gap-2 mt-3 bg-indigo-50 border-2 border-indigo-100 px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold text-indigo-900">
+          <span>إعداد الأستاذة: <strong>أ/ منال عادل</strong></span>
+          <span class="text-indigo-300">|</span>
+          <span>واتساب: <strong>01033445583</strong></span>
+        </div>
+      </div>
+
+      <!-- Error Banner -->
+      <div id="welcomeError" class="hidden mb-4 p-3 rounded-2xl bg-red-50 border-2 border-red-300 text-red-700 font-extrabold text-center text-sm"></div>
+
+      <!-- Student Inputs -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+        <div>
+          <label for="studentName" class="block font-black text-slate-800 mb-1.5 text-sm">اسم الطالب / الطالبة (مطلوب) *</label>
+          <input id="studentName" type="text" placeholder="اكتب اسمك الثلاثي هنا..." class="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-indigo-500 outline-none font-bold text-base bg-slate-50" />
+        </div>
+        <div>
+          <label for="studentClass" class="block font-black text-slate-800 mb-1.5 text-sm">الصف / الفصل</label>
+          <input id="studentClass" type="text" value="السادس الابتدائي" placeholder="مثال: 6 / 1" class="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-indigo-500 outline-none font-bold text-base bg-slate-50" />
+        </div>
+      </div>
+
+      <!-- Mode Selector -->
+      <div class="mb-5">
+        <label class="block font-black text-slate-800 mb-2 text-sm">اختر وضع المغامرة:</label>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button type="button" id="modePractice" onclick="selectMode('practice')" class="p-4 rounded-2xl border-3 border-indigo-500 bg-indigo-50 text-right shadow-sm transition cursor-pointer">
+            <div class="font-black text-indigo-900 text-base mb-1">🎮 وضع التدريب (المحاولة الثانية)</div>
+            <p class="text-xs font-bold text-slate-600">يتيح لك محاولة ثانية مع تلميح لطيف عند الخطأ (بدون احتساب السؤال مرتين في الدرجة).</p>
+          </button>
+          <button type="button" id="modeExam" onclick="selectMode('exam')" class="p-4 rounded-2xl border-3 border-slate-200 bg-slate-50 text-right shadow-sm transition cursor-pointer">
+            <div class="font-black text-slate-800 text-base mb-1">🏆 وضع التقييم النهائي</div>
+            <p class="text-xs font-bold text-slate-600">محاولة واحدة لكل سؤال مع تصحيح فوري وتفسير نحوي وإصدار شهادة الإنجاز الذهبية.</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Instructions -->
+      <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 mb-6 text-xs sm:text-sm font-bold text-amber-900 leading-relaxed">
+        <div class="font-black text-amber-800 mb-1">📌 تعليمات هامة قبل البدء:</div>
+        <ul class="list-disc list-inside space-y-1">
+          <li>يضم الاختبار <strong>74 سؤالاً</strong> مدققاً في: النكرة والمعرفة، أنواع المعارف، الأسماء الخمسة، أنواع الخبر، كان وأخواتها، إن وأخواتها، بالإضافة إلى <strong>تحدي قطع الوزارة (5 قطع كاملة × 3 أسئلة)</strong>.</li>
+          <li>لا يمكن بدء الاختبار بدون كتابة اسم الطالب.</li>
+          <li>الخصوصية محفوظة: تُسجَّل نتيجتك للمعلمة فقط ولا تظهر لأي طالب آخر.</li>
+        </ul>
+      </div>
+
+      <!-- Start Button -->
+      <div class="text-center">
+        <button type="button" onclick="startQuiz()" class="btn-3d btn-gold-3d px-10 py-4 rounded-2xl font-black text-xl sm:text-2xl inline-flex items-center gap-2">
+          🚀 ابدأ المغامرة
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: QUIZ ==================== -->
+    <section id="screenQuiz" class="screen card-3d p-5 sm:p-8">
+      <!-- Top Quiz Meta -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <span id="qCounter" class="bg-indigo-100 text-indigo-900 px-3 py-1 rounded-full font-black text-xs sm:text-sm">سؤال 1 من 74</span>
+        <span id="qTopic" class="bg-amber-100 text-amber-900 px-3 py-1 rounded-full font-black text-xs sm:text-sm">النكرة والمعرفة</span>
+        <span id="qScore" class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-full font-black text-xs sm:text-sm">النقاط: 0</span>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full h-4 bg-slate-200 rounded-full overflow-hidden mb-5">
+        <div id="progressBar" class="h-full bg-gradient-to-l from-emerald-500 to-indigo-500 transition-all duration-300" style="width: 0%;"></div>
+      </div>
+
+      <!-- Passage Container (for تحدي قطع الوزارة) -->
+      <div id="passageContainer" class="hidden mb-4 p-4 rounded-2xl bg-amber-50 border-2 border-dashed border-amber-400 text-slate-800 leading-loose font-bold text-sm sm:text-base"></div>
+
+      <!-- Question Text -->
+      <h2 id="questionText" class="text-lg sm:text-2xl font-black text-slate-900 leading-relaxed mb-5"></h2>
+
+      <!-- Options -->
+      <div id="optionsContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4"></div>
+
+      <!-- Feedback Box -->
+      <div id="feedbackBox" class="hidden rounded-2xl p-4 border-2 font-bold text-sm sm:text-base mb-4"></div>
+
+      <!-- Quiz Controls -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+        <button type="button" onclick="confirmGoHome()" class="btn-3d btn-light-3d px-4 py-2.5 rounded-xl font-extrabold text-sm">
+          🏠 العودة للرئيسية
+        </button>
+        <button type="button" id="nextBtn" onclick="nextQuestion()" class="hidden btn-3d btn-primary-3d px-6 py-3 rounded-xl font-black text-base">
+          السؤال التالي ⬅️
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 3: RESULTS & CERTIFICATE ==================== -->
+    <section id="screenResult" class="screen card-3d p-5 sm:p-8">
+      <div class="text-center mb-4">
+        <div class="text-5xl mb-2">🎉🏅🎉</div>
+        <h2 class="text-2xl sm:text-3xl font-black text-indigo-900">أحسنت يا بطل! انتهت المغامرة</h2>
+      </div>
+
+      <!-- Result Stats -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+        <div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-3 text-center">
+          <div id="resScore" class="text-2xl font-black text-indigo-900">0</div>
+          <div class="text-xs font-bold text-indigo-700">الدرجة</div>
+        </div>
+        <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-3 text-center">
+          <div id="resPercent" class="text-2xl font-black text-emerald-900">0%</div>
+          <div class="text-xs font-bold text-emerald-700">النسبة المئوية</div>
+        </div>
+        <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-3 text-center">
+          <div id="resGrade" class="text-xl font-black text-amber-900">-</div>
+          <div class="text-xs font-bold text-amber-700">التقدير</div>
+        </div>
+        <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-3 text-center">
+          <div id="resSync" class="text-base font-black text-sky-900">حُفظ محلياً</div>
+          <div class="text-xs font-bold text-sky-700">حالة الحفظ</div>
+        </div>
+      </div>
+
+      <!-- Golden Printable Certificate -->
+      <div id="certArea" class="rounded-3xl p-6 sm:p-10 text-center bg-gradient-to-br from-amber-50 via-white to-amber-100 border-8 border-double border-amber-500 shadow-xl mb-6">
+        <div class="text-4xl mb-2">🌟 🏅 🌟</div>
+        <h3 class="text-2xl sm:text-3xl font-black text-amber-700 mb-1">شهادة تقدير وإنجاز</h3>
+        <p class="text-slate-700 font-bold text-sm sm:text-base mb-2">تشهد الأستاذة <strong>أ/ منال عادل</strong> بأن البطل / البطلة:</p>
+        <div id="certName" class="text-2xl sm:text-4xl font-black text-indigo-900 my-3 underline decoration-amber-400 decoration-4 underline-offset-8">-</div>
+        <p class="text-slate-700 font-bold text-sm sm:text-base">بالصف: <strong id="certClass">-</strong></p>
+        <p class="text-slate-800 font-bold text-sm sm:text-lg my-3">
+          قد أتم بنجاح اختبار <strong>«أبطال النحو – الصف السادس الابتدائي (الترم الأول 2025/2026)»</strong>
+        </p>
+        <div class="inline-flex flex-wrap items-center justify-center gap-3 bg-white/90 border-2 border-amber-400 px-6 py-2.5 rounded-2xl font-black text-amber-800 text-base sm:text-lg mb-4">
+          <span>الدرجة: <strong id="certScore">0</strong></span>
+          <span>|</span>
+          <span>النسبة: <strong id="certPercent">0%</strong></span>
+          <span>|</span>
+          <span>التقدير: <strong id="certGrade">-</strong></span>
+        </div>
+        <p class="text-xs sm:text-sm font-bold text-slate-600">
+          التاريخ: <span id="certDate">-</span> &nbsp;|&nbsp; توقيع المعلمة: <strong>أ/ منال عادل</strong> &nbsp;|&nbsp; واتساب: <strong>01033445583</strong>
+        </p>
+      </div>
+
+      <!-- Result Actions -->
+      <div class="flex flex-wrap justify-center gap-3 mb-8">
+        <button type="button" onclick="window.print()" class="btn-3d btn-gold-3d px-6 py-3 rounded-xl font-black text-sm sm:text-base">
+          🖨️ طباعة / تحميل الشهادة PDF
+        </button>
+        <a href="https://wa.me/201033445583?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%D8%A9%20%D9%85%D9%86%D8%A7%D9%84%D8%8C%20%D8%A3%D8%AA%D9%85%D9%85%D8%AA%20%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%20%D8%A3%D8%A8%D8%B7%D8%A7%D9%84%20%D8%A7%D9%84%D9%86%D8%AD%D9%88" target="_blank" class="btn-3d btn-green-3d px-6 py-3 rounded-xl font-black text-sm sm:text-base inline-flex items-center gap-1">
+          إرسال للمعلمة 💬
+        </a>
+        <button type="button" onclick="goHome()" class="btn-3d btn-primary-3d px-6 py-3 rounded-xl font-black text-sm sm:text-base">
+          🔄 محاولة جديدة
+        </button>
+      </div>
+
+      <!-- Answer Review -->
+      <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-4 sm:p-5">
+        <h3 class="text-lg font-black text-indigo-900 mb-3">📝 مراجعة إجاباتك والتفسير النحوي</h3>
+        <div id="reviewContainer" class="divide-y divide-slate-200 space-y-3 text-sm"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 4: TEACHER DASHBOARD ==================== -->
+    <section id="screenTeacher" class="screen hidden card-3d p-5 sm:p-8 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-xl sm:text-2xl font-black text-indigo-900">👩‍🏫 لوحة تحكم المعلمة – أ/ منال عادل</h2>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="exportCSV()" class="btn-3d btn-gold-3d px-4 py-2 rounded-xl font-extrabold text-xs sm:text-sm">📥 تصدير CSV / Excel</button>
+          <button type="button" onclick="goHome()" class="btn-3d btn-light-3d px-4 py-2 rounded-xl font-extrabold text-xs sm:text-sm">خروج</button>
+        </div>
+      </div>
+
+      <!-- KPI Stats -->
+      <div id="teacherStats" class="grid grid-cols-2 sm:grid-cols-5 gap-3"></div>
+
+      <!-- Error Analysis by Topic -->
+      <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-4">
+        <h3 class="font-black text-indigo-900 text-sm mb-3">📊 تحليل الأخطاء حسب الفرع النحوي</h3>
+        <div id="topicErrorBars" class="space-y-2.5 text-xs font-bold"></div>
+      </div>
+
+      <!-- Search -->
+      <div>
+        <input id="teacherSearch" type="text" oninput="renderTeacherTable()" placeholder="🔍 ابحث عن طالب بالاسم..." class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-300 focus:border-indigo-500 outline-none font-bold text-sm" />
+      </div>
+
+      <!-- Attempts Table -->
+      <div class="overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-right text-xs sm:text-sm border-collapse">
+          <thead class="bg-indigo-100 text-indigo-900 font-black">
+            <tr>
+              <th class="p-3 border-b border-slate-200">اسم الطالب</th>
+              <th class="p-3 border-b border-slate-200">الصف</th>
+              <th class="p-3 border-b border-slate-200">الوضع</th>
+              <th class="p-3 border-b border-slate-200">الحالة</th>
+              <th class="p-3 border-b border-slate-200">الدرجة</th>
+              <th class="p-3 border-b border-slate-200">النسبة</th>
+              <th class="p-3 border-b border-slate-200">وقت الدخول</th>
+            </tr>
+          </thead>
+          <tbody id="teacherTableBody" class="bg-white divide-y divide-slate-200 font-bold"></tbody>
+        </table>
+      </div>
+
+      <!-- Google Sheets Integration -->
+      <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4">
+        <h3 class="font-black text-emerald-900 text-sm mb-1">🔗 ربط Google Sheets (اختياري للمزامنة في الخلفية)</h3>
+        <p class="text-xs font-bold text-emerald-800 mb-3">
+          ضعي رابط Google Apps Script Web App هنا ليتم إرسال كل محاولة تلقائياً في الخلفية دون تعطيل الطلاب.
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <input id="sheetUrlInput" type="text" placeholder="https://script.google.com/macros/s/....../exec" class="flex-1 min-w-[220px] px-3 py-2 rounded-xl border-2 border-emerald-300 outline-none text-xs font-bold bg-white" />
+          <button type="button" onclick="saveSheetUrl()" class="btn-3d btn-primary-3d px-4 py-2 rounded-xl font-extrabold text-xs">حفظ الرابط</button>
+        </div>
+        <div id="sheetSavedMsg" class="text-xs font-extrabold text-emerald-800 mt-2"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Teacher Dashboard Link Modal -->
+  <div id="teacherModal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+    <div class="card-3d max-w-sm w-full p-6">
+      <h3 class="text-lg font-black text-indigo-900 mb-2">🔐 لوحة المعلمة</h3>
+      <p class="text-xs font-bold text-slate-600 mb-3">الرابط المركزي جاهز. اضغطي «فتح لوحة النتائج»، ثم أدخلي كلمة مرور المعلمة في صفحة لوحة النتائج. لا تشاركي كلمة المرور مع الطلاب.</p>
+      <input id="teacherPassInput" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-4 py-2.5 rounded-xl border-2 border-slate-300 focus:border-indigo-500 outline-none font-bold text-xs mb-2" />
+      <div id="teacherLoginErr" class="text-xs font-bold text-red-600 mb-3"></div>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeTeacherLogin()" class="btn-3d btn-light-3d px-4 py-2 rounded-xl font-extrabold text-xs">إلغاء</button>
+        <button type="button" onclick="verifyTeacherLogin()" class="btn-3d btn-primary-3d px-4 py-2 rounded-xl font-extrabold text-xs">فتح لوحة النتائج</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Safe LocalStorage Helpers (wrapped in try/catch)
+    function safeGet(key, fallback) {
+      try { return localStorage.getItem(key) || fallback; } catch (e) { return fallback; }
+    }
+    function safeSet(key, val) {
+      try { localStorage.setItem(key, val); } catch (e) {}
+    }
+
+    // Application State
+    let soundEnabled = true;
+    let selectedMode = 'practice';
+    let currentIndex = 0;
+    let score = 0;
+    let firstTryFailed = false;
+    let firstTryAnswer = null;
+    let answersLog = [];
+    let currentSessionId = null;
+    let quizQuestions = [];
+
+    // Web Audio API Sound Effects
+    function playTone(freq, duration) {
+      if (!soundEnabled) return;
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        const ctx = new AudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.frequency.value = freq;
+        osc.type = 'triangle';
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + duration);
+        osc.stop(ctx.currentTime + duration);
+      } catch (e) {}
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById('soundToggle').textContent = soundEnabled ? '🔊 الصوت: يعمل' : '🔇 الصوت: مكتوم';
+    }
+
+    // Confetti & Stars Celebration
+    function launchConfetti() {
+      const shapes = ['⭐', '🌟', '🎉', '✨'];
+      const colors = ['#f59e0b', '#10b981', '#4f46e5', '#ec4899', '#06b6d4'];
+      for (let i = 0; i < 24; i++) {
+        const el = document.createElement('div');
+        el.className = 'confetti-piece';
+        el.style.left = (Math.random() * 100) + 'vw';
+        el.style.animationDuration = (1.6 + Math.random() * 1.4) + 's';
+        if (i % 3 === 0) {
+          el.textContent = shapes[Math.floor(Math.random() * shapes.length)];
+          el.style.fontSize = '20px';
+        } else {
+          el.style.width = '10px';
+          el.style.height = '14px';
+          el.style.borderRadius = '3px';
+          el.style.background = colors[Math.floor(Math.random() * colors.length)];
+        }
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 3200);
+      }
+    }
+
+    // Full Verified Question Bank: 74 Questions
+    const bank = [
+      // ==================== 1. النكرة والمعرفة (9) ====================
+      { t: "النكرة والمعرفة", q: "أي من الكلمات التالية يُعد اسماً نكرة؟", opts: ["المعلم", "كتابٌ", "مصر", "الذي"], a: 1, exp: "كلمة (كتابٌ) نكرة لأنها تدل على شيء غير محدد ولم تقترن بـ (ال) أو الإضافة." },
+      { t: "النكرة والمعرفة", q: "حدد الكلمة المعرفة في الجملة: (قرأتُ قصةً ممتعةً في المكتبة).", opts: ["قصةً", "ممتعةً", "المكتبة", "قرأتُ"], a: 2, exp: "(المكتبة) معرفة لأنها تبدأ بـ (ال) التعريف." },
+      { t: "النكرة والمعرفة", q: "كلمة (مهنة) في جملة (مهنةُ الفلاحِ شريفةٌ) تُعد:", opts: ["نكرة", "معرفة بالإضافة", "علماً", "ضميراً"], a: 1, exp: "عُرّفت كلمة (مهنة) بإضافتها إلى المعرفة (الفلاح)." },
+      { t: "النكرة والمعرفة", q: "أي الجمل التالية تحتوي على اسمين نكرتين؟", opts: ["الشمسُ ساطعةٌ", "رأيتُ طائراً جميلاً", "أحمدُ يحبُّ مصرَ", "هذا هو المعلمُ"], a: 1, exp: "(طائراً) و(جميلاً) كلاهما نكرة غير محددة." },
+      { t: "النكرة والمعرفة", q: "كلمة (الصادقُ) في جملة (الصادقُ محبوبٌ) هي:", opts: ["معرفة بـ ال", "نكرة", "اسم إشارة", "اسم موصول"], a: 0, exp: "اقترنت كلمة (الصادق) بأل التعريف فأصبحت معرفة." },
+      { t: "النكرة والمعرفة", q: "اختر الاسم النكرة من بين الكلمات الآتية:", opts: ["هذا", "نحن", "شجرةٌ", "القدس"], a: 2, exp: "(شجرةٌ) اسم نكرة غير معين." },
+      { t: "النكرة والمعرفة", q: "في جملة (طالبُ العلمِ مجتهدٌ)، كلمة (طالب) تُعد:", opts: ["نكرة", "معرفة بالإضافة", "علماً", "ضميراً"], a: 1, exp: "لأنها أُضيفت إلى اسم معرف بـ (ال) وهو (العلم)." },
+      { t: "النكرة والمعرفة", q: "أي مما يلي ليس من المعارف؟", opts: ["رمضان", "الذين", "قلمٌ", "أنتَ"], a: 2, exp: "(قلمٌ) نكرة، أما الباقي فعلم واسم موصول وضمير." },
+      { t: "النكرة والمعرفة", q: "في جملة (قلمُكَ جديدٌ)، كلمة (قلمُكَ) معرفة لأنها:", opts: ["علم", "أُضيفت إلى ضمير", "اسم إشارة", "بدأت بـ ال"], a: 1, exp: "إضافة الاسم النكرة (قلم) إلى كاف الخطاب تجعله معرفة بالإضافة." },
+
+      // ==================== 2. أنواع المعارف (10) ====================
+      { t: "أنواع المعارف", q: "نوع المعرفة في كلمة (مصر) هو:", opts: ["ضمير", "علم", "اسم إشارة", "معرف بـ ال"], a: 1, exp: "اسم البلد أو الشخص أو الشهر يُسمى علماً." },
+      { t: "أنواع المعارف", q: "كلمة (هؤلاء) تُعد معرفة لأنها:", opts: ["اسم موصول", "اسم إشارة", "ضمير", "علم"], a: 1, exp: "(هؤلاء) اسم إشارة للجمع العاقل." },
+      { t: "أنواع المعارف", q: "أي الكلمات التالية ضمير منفصل؟", opts: ["الذي", "نحن", "تلك", "أحمد"], a: 1, exp: "(نحن) ضمير متكلم بارز منفصل." },
+      { t: "أنواع المعارف", q: "في جملة (هذه هي القصةُ التي قرأتُها)، كلمة (التي) هي:", opts: ["اسم إشارة", "اسم موصول", "علم", "ضمير"], a: 1, exp: "(التي) اسم موصول للمفرد المؤنث." },
+      { t: "أنواع المعارف", q: "عدد المعارف في جملة (الشبابُ هم الأملُ):", opts: ["واحد", "اثنان", "ثلاثة", "أربعة"], a: 2, exp: "المعارف هي: (الشباب - هم - الأمل)." },
+      { t: "أنواع المعارف", q: "الفاعل في جملة (أحبُّ القراءةَ) ضمير مستتر تقديره:", opts: ["هو", "هي", "أنا", "نحن"], a: 2, exp: "المتكلم هو أنا، فالتقدير: أحبُّ أنا القراءةَ." },
+      { t: "أنواع المعارف", q: "كلمة (كتابي) معرفة بسبب:", opts: ["ال التعريف", "إضافتها إلى ياء المتكلم", "كونها علماً", "كونها اسم إشارة"], a: 1, exp: "إضافة الاسم النكرة إلى ضمير تجعله معرفة بالإضافة." },
+      { t: "أنواع المعارف", q: "أي مما يلي يُعد علماً؟", opts: ["الكتاب", "أنتِ", "رمضان", "اللتان"], a: 2, exp: "(رمضان) اسم شهر فهو علم." },
+      { t: "أنواع المعارف", q: "كلمة (تلكَ) في جملة (تلكَ النجمةُ مضيئةٌ) تُعد:", opts: ["اسم إشارة للبعيد", "اسماً موصولاً", "ضميراً", "علماً"], a: 0, exp: "(تلك) اسم إشارة للمفرد المؤنث البعيد." },
+      { t: "أنواع المعارف", q: "في جملة (فاز اللاعبون الذين اجتهدوا)، الاسم الموصول هو:", opts: ["فاز", "اللاعبون", "الذين", "اجتهدوا"], a: 2, exp: "(الذين) اسم موصول لجمع الذكور العاقل." },
+
+      // ==================== 3. الأسماء الخمسة (10) ====================
+      { t: "الأسماء الخمسة", q: "علامة رفع الأسماء الخمسة هي:", opts: ["الضمة", "الألف", "الواو", "الياء"], a: 2, exp: "تُرفع الأسماء الخمسة بالواو، وتُنصب بالألف، وتُجر بالياء." },
+      { t: "الأسماء الخمسة", q: "سلمتُ على ........ في الحفل.", opts: ["حموكَ", "حماكَ", "حميكَ", "حمو"], a: 2, exp: "مجرور بحرف الجر (على) وعلامة جره الياء." },
+      { t: "الأسماء الخمسة", q: "إنَّ ........ بكرٍ رجلٌ صالحٌ.", opts: ["أبو", "أبا", "أبي", "أبٌ"], a: 1, exp: "اسم إنَّ منصوب وعلامة نصبه الألف." },
+      { t: "الأسماء الخمسة", q: "ينطقُ ........ الصدقَ دائماً.", opts: ["فوكَ", "فاكَ", "فيكَ", "فمكَ"], a: 0, exp: "فاعل مرفوع وعلامة رفعه الواو." },
+      { t: "الأسماء الخمسة", q: "كلمة (إخوتُك) في (إخوتُك مؤدبون) تُرفع بـ:", opts: ["الواو", "الضمة", "الألف", "الياء"], a: 1, exp: "لأنها جمع وليست مفردة، ففقدت شرط الأسماء الخمسة وتُرفع بالضمة." },
+      { t: "الأسماء الخمسة", q: "الكلمة التي تأتي بعد (ذو / ذا / ذي) تُعرب دائماً:", opts: ["خبراً", "مضافاً إليه", "فاعلاً", "نعتاً"], a: 1, exp: "يشترط أن تُضاف (ذو) إلى اسم ظاهر يُعرب مضافاً إليه مجروراً." },
+      { t: "الأسماء الخمسة", q: "استقبلتُ أبي في المطار؛ علامة نصب (أبي) هي:", opts: ["الألف", "الياء", "الفتحة المقدرة", "الكسرة"], a: 2, exp: "أُضيفت إلى ياء المتكلم ففقدت شرط الأسماء الخمسة وتُعرب بحركات مقدرة." },
+      { t: "الأسماء الخمسة", q: "أصبحَ أخوكَ ........ علمٍ غزيرٍ.", opts: ["ذو", "ذا", "ذي", "ذوو"], a: 1, exp: "خبر أصبح منصوب وعلامة نصبه الألف." },
+      { t: "الأسماء الخمسة", q: "أي جملة تحتوي على اسم من الأسماء الخمسة مُعرب بالحروف؟", opts: ["جاء أبي", "جاء أخوان", "أبوكَ كريمٌ", "فمكَ نظيفٌ"], a: 2, exp: "(أبوكَ) مفرد مضاف لغير ياء المتكلم فيُرفع بالواو." },
+      { t: "الأسماء الخمسة", q: "خذِ النصيحةَ من ........ الحكمةِ.", opts: ["ذو", "ذا", "ذي", "ذوي"], a: 2, exp: "اسم مجرور بحرف الجر (من) وعلامة جره الياء." },
+
+      // ==================== 4. أنواع الخبر (10) ====================
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (الشمسُ ساطعةٌ):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 0, exp: "كلمة واحدة اسم ليس بها ضمير رابط، فهو خبر مفرد." },
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (الحديقةُ أشجارُها عاليةٌ):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 1, exp: "يبدأ باسم متصل بضمير يعود على المبتدأ، فهو خبر جملة اسمية." },
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (العصفورُ فوقَ الشجرةِ):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 3, exp: "بدأ بظرف مكان (فوق) فهو خبر شبه جملة." },
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (الطالبُ يذاكرُ دروسَه):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 2, exp: "بدأ بفعل مضارع (يذاكر) فهو خبر جملة فعلية." },
+      { t: "أنواع الخبر", q: "الرابط في جملة (الربيعُ أجواؤهُ تسعدني) هو:", opts: ["الواو", "الهاء", "الياء", "ضمير مستتر"], a: 1, exp: "الهاء في (أجواؤه) تعود على المبتدأ (الربيع)." },
+      { t: "أنواع الخبر", q: "الرابط في جملة (العلمُ يصنعُ المعجزات):", opts: ["ضمير متصل", "ضمير مستتر تقديره هو", "اسم ظاهر", "لا يوجد"], a: 1, exp: "الفاعل ضمير مستتر تقديره (هو) يعود على العلم." },
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (الوقتُ من ذهبٍ):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 3, exp: "(من ذهب) جار ومجرور فهو خبر شبه جملة." },
+      { t: "أنواع الخبر", q: "عند تحويل خبر (الفندقُ تصميمُه جميلٌ) إلى مفرد تصبح:", opts: ["الفندق جميلٌ التصميمَ", "الفندق جميلُ التصميمِ", "الفندق يصمم جميل", "الفندق في تصميم"], a: 1, exp: "(جميلُ) خبر مفرد مضاف إلى (التصميمِ)." },
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (المعلمون رسالتُهم ساميةٌ):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 1, exp: "(رسالتُهم ساميةٌ) جملة اسمية كاملة." },
+      { t: "أنواع الخبر", q: "نوع الخبر في جملة (اللاعبون ماهرون):", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 0, exp: "الخبر المفرد قد يدل على المثنى أو الجمع ما دام كلمة واحدة اسماً." },
+
+      // ==================== 5. كان وأخواتها (10) ====================
+      { t: "كان وأخواتها", q: "كان وأخواتها أفعال ناسخة تدخل على الجملة الاسمية فـ:", opts: ["تنصب المبتدأ وترفع الخبر", "ترفع المبتدأ وتنصب الخبر", "تجزم الفعلين", "تجر الاسمين"], a: 1, exp: "ترفع المبتدأ (اسمها) وتنصب الخبر (خبرها)." },
+      { t: "كان وأخواتها", q: "........ الحقُّ منتصراً. (للدلالة على الاستمرار):", opts: ["ظلَّ", "أضحى", "ليسَ", "إنَّ"], a: 0, exp: "الفعل (ظلَّ) يفيد الاستمرار." },
+      { t: "كان وأخواتها", q: "أمسى ........ يتسامرانِ.", opts: ["الصديقينِ", "الصديقانِ", "الأصدقاءُ", "الصديقُ"], a: 1, exp: "اسم أمسى مرفوع بالألف لأنه مثنى." },
+      { t: "كان وأخواتها", q: "ظلَّ العلمُ ........ .", opts: ["مرفوعٌ", "مرفوعاً", "مرفوعٍ", "مرفوعون"], a: 1, exp: "خبر ظل منصوب وعلامة نصبه الفتحة." },
+      { t: "كان وأخواتها", q: "الفعل الذي يفيد النفي من أخوات كان هو:", opts: ["صار", "بات", "ليس", "ظل"], a: 2, exp: "(ليس) فعل ناسخ يفيد النفي." },
+      { t: "كان وأخواتها", q: "في جملة (كنْ متفائلاً)، اسم (كن) هو:", opts: ["متفائلاً", "ضمير مستتر تقديره أنت", "ظاهر", "لا يوجد"], a: 1, exp: "الاسم ضمير مستتر تقديره (أنت)، و(متفائلاً) خبرها." },
+      { t: "كان وأخواتها", q: "تصويب جملة (كان اللاعبان ماهران):", opts: ["كان اللاعبين ماهرين", "كان اللاعبان ماهرين", "كان اللاعبين ماهران", "صحيحة"], a: 1, exp: "اسم كان مرفوع بالألف وخبرها منصوب بالياء." },
+      { t: "كان وأخواتها", q: "عند حذف (أصبح) من جملة (أصبحتم ماهرين) تصبح:", opts: ["أنتم ماهرين", "أنتم ماهرون", "هم ماهرون", "نحن ماهرون"], a: 1, exp: "تعود الجملة الاسمية: مبتدأ وخبر مرفوع بالواو." },
+      { t: "كان وأخواتها", q: "الفعل (صار) يفيد:", opts: ["الاستمرار", "التحول", "النفي", "الصباح"], a: 1, exp: "(صار) يدل على تحول الشيء من حال إلى حال." },
+      { t: "كان وأخواتها", q: "خبر كان في جملة (كانت السماءُ نجومُها لامعةٌ) نوعه:", opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"], a: 1, exp: "(نجومُها لامعةٌ) خبر جملة اسمية." },
+
+      // ==================== 6. إن وأخواتها (10) ====================
+      { t: "إن وأخواتها", q: "إنَّ وأخواتها حروف ناسخة تدخل على الجملة الاسمية فـ:", opts: ["ترفع وتنصب", "تنصب المبتدأ وترفع الخبر", "تجر المبتدأ", "ترفع الاثنين"], a: 1, exp: "تنصب المبتدأ (اسمها) وترفع الخبر (خبرها)." },
+      { t: "إن وأخواتها", q: "لعلَّ ........ مخلصون.", opts: ["المعلمون", "المعلمين", "المعلمان", "المعلمُ"], a: 1, exp: "اسم لعل منصوب بالياء لأنه جمع مذكر سالم." },
+      { t: "إن وأخواتها", q: "الحرف الناسخ الذي يفيد الاستدراك هو:", opts: ["ليتَ", "لعلَّ", "لكنَّ", "كأنَّ"], a: 2, exp: "(لكنَّ) تفيد الاستدراك لمنع الفهم الخاطئ." },
+      { t: "إن وأخواتها", q: "إنكما ........ .", opts: ["ناجحينِ", "ناجحانِ", "ناجحونَ", "ناجحاً"], a: 1, exp: "خبر إنَّ مرفوع وعلامة رفعه الألف لأنه مثنى." },
+      { t: "إن وأخواتها", q: "ليتَ البحرَ مياهُهُ ........ .", opts: ["صافيةً", "صافيةٌ", "صافيةٍ", "صافٍ"], a: 1, exp: "خبر المبتدأ الثاني (مياهُهُ) مرفوع بالضمة." },
+      { t: "إن وأخواتها", q: "إنَّ المؤمناتِ ........ (علامة نصب المؤمنات):", opts: ["الفتحة", "الكسرة", "الياء", "الألف"], a: 1, exp: "جمع المؤنث السالم يُنصب بالكسرة نيابةً عن الفتحة." },
+      { t: "إن وأخواتها", q: "عند وضع (إنَّ) بدل (ظلَّ) في (ظلَّ أخوكَ ذا خلقٍ) تصبح:", opts: ["إنَّ أخوكَ ذا خلقٍ", "إنَّ أخاكَ ذو خلقٍ", "إنَّ أخيكَ ذي خلقٍ", "إنَّ أخاكَ ذا خلقٍ"], a: 1, exp: "اسم إنَّ منصوب بالألف وخبرها مرفوع بالواو." },
+      { t: "إن وأخواتها", q: "الحرف الناسخ الذي يفيد التمني هو:", opts: ["لعلَّ", "ليتَ", "كأنَّ", "إنَّ"], a: 1, exp: "(ليتَ) للتمني، أما (لعلَّ) فللترجي." },
+      { t: "إن وأخواتها", q: "كأنني ........ في السماءِ.", opts: ["طائراً", "طائرٌ", "طائرٍ", "طيران"], a: 1, exp: "الياء اسم كأنَّ، و(طائرٌ) خبرها مرفوع بالضمة." },
+      { t: "إن وأخواتها", q: "الحرف الناسخ الذي يفيد التشبيه هو:", opts: ["إنَّ", "أنَّ", "كأنَّ", "لكنَّ"], a: 2, exp: "(كأنَّ) حرف ناسخ يفيد التشبيه." },
+
+      // ==================== 7. تحدي قطع الوزارة (5 قطع كاملة × 3 أسئلة = 15 سؤالاً مدققاً) ====================
+      // القطعة 1 (مقتبسة من النماذج الاسترشادية المنشورة)
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "مدرستُنا نظيفةٌ جميلةٌ متطورةٌ. هذا الشعارُ كان دائماً أمامَنا ونحن صغارٌ في أرضِ مصرَ...",
+        source: "القطعة 1 – مقتبسة من النماذج الاسترشادية المنشورة للصف السادس الابتدائي",
+        q: "في القطعة الأولى: اسم الفعل الناسخ (كان) في جملة (كان دائماً أمامَنا) هو:",
+        opts: ["دائماً", "أمامَنا", "ضمير مستتر تقديره هو (يعود على الشعار)", "مدرستُنا"],
+        a: 2,
+        exp: "اسم (كان) ضمير مستتر تقديره (هو) يعود على (الشعار)، و(أمامَنا) خبر شبه جملة."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "مدرستُنا نظيفةٌ جميلةٌ متطورةٌ. هذا الشعارُ كان دائماً أمامَنا ونحن صغارٌ في أرضِ مصرَ...",
+        source: "القطعة 1 – مقتبسة من النماذج الاسترشادية المنشورة للصف السادس الابتدائي",
+        q: "في القطعة الأولى: نوع خبر (كان) في جملة (كان دائماً أمامَنا) هو:",
+        opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"],
+        a: 3,
+        exp: "(أمامَنا) ظرف مكان متصل بضمير، فهو خبر شبه جملة في محل نصب."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "مدرستُنا نظيفةٌ جميلةٌ متطورةٌ. هذا الشعارُ كان دائماً أمامَنا ونحن صغارٌ في أرضِ مصرَ...",
+        source: "القطعة 1 – مقتبسة من النماذج الاسترشادية المنشورة للصف السادس الابتدائي",
+        q: "في القطعة الأولى: المعرفة التي نوعها (اسم إشارة) هي:",
+        opts: ["نحن", "هذا", "مصرَ", "الشعارُ"],
+        a: 1,
+        exp: "(هذا) اسم إشارة للمفرد المذكر، وهو من أنواع المعارف."
+      },
+
+      // القطعة 2 (تدريبية محاكية لنمط امتحانات 2025/2026)
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "إنَّ العلمَ سبيلُ التقدمِ والرقيِّ، فاحرصْ يا بنيَّ على طلبِه لتكونَ ذا مكانةٍ عاليةٍ في مجتمعِك، فالمجتهدون أهدافُهم واضحةٌ، وهم الذين يبنون المستقبلَ.",
+        source: "القطعة 2 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "إعراب كلمة (ذا) في القطعة الثانية هو:",
+        opts: ["مبتدأ مرفوع بالواو", "خبر تكون منصوب بالألف", "اسم مجرور بالياء", "فاعل مرفوع بالضمة"],
+        a: 1,
+        exp: "خبر الفعل الناسخ (تكون) منصوب وعلامة نصبه الألف؛ لأنه من الأسماء الخمسة."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "إنَّ العلمَ سبيلُ التقدمِ والرقيِّ، فاحرصْ يا بنيَّ على طلبِه لتكونَ ذا مكانةٍ عاليةٍ في مجتمعِك، فالمجتهدون أهدافُهم واضحةٌ، وهم الذين يبنون المستقبلَ.",
+        source: "القطعة 2 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "نوع خبر المبتدأ (المجتهدون) في جملة (المجتهدون أهدافُهم واضحةٌ) هو:",
+        opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"],
+        a: 1,
+        exp: "(أهدافُهم واضحةٌ) خبر جملة اسمية، والرابط هو الضمير المتصل (هم)."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "إنَّ العلمَ سبيلُ التقدمِ والرقيِّ، فاحرصْ يا بنيَّ على طلبِه لتكونَ ذا مكانةٍ عاليةٍ في مجتمعِك، فالمجتهدون أهدافُهم واضحةٌ، وهم الذين يبنون المستقبلَ.",
+        source: "القطعة 2 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "الاسم الموصول في القطعة الثانية هو:",
+        opts: ["هم", "يا بنيَّ", "الذين", "ذا"],
+        a: 2,
+        exp: "(الذين) اسم موصول لجمع الذكور العاقل، وهو من المعارف."
+      },
+
+      // القطعة 3 (تدريبية محاكية لنمط امتحانات 2025/2026)
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "تظلُّ مصرُ منارةً للعلمِ والحضارةِ، فهي تحتضنُ المبدعينَ من أبنائِها، ولعلَّ الشبابَ يدركون قيمةَ العملِ؛ لأنَّ ذا الطموحِ يحققُ أحلامَه بالعزيمةِ.",
+        source: "القطعة 3 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "إعراب كلمة (المبدعينَ) في القطعة الثالثة هو:",
+        opts: ["فاعل مرفوع بالواو", "مفعول به منصوب بالياء", "اسم تظل مرفوع", "خبر لعل مرفوع"],
+        a: 1,
+        exp: "وقع عليها فعل الاحتضان، فهي مفعول به منصوب وعلامة نصبه الياء؛ لأنه جمع مذكر سالم."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "تظلُّ مصرُ منارةً للعلمِ والحضارةِ، فهي تحتضنُ المبدعينَ من أبنائِها، ولعلَّ الشبابَ يدركون قيمةَ العملِ؛ لأنَّ ذا الطموحِ يحققُ أحلامَه بالعزيمةِ.",
+        source: "القطعة 3 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "نوع خبر الحرف الناسخ (لعلَّ) في جملة (ولعلَّ الشبابَ يدركون قيمةَ العملِ) هو:",
+        opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"],
+        a: 2,
+        exp: "(يدركون قيمة العمل) بدأ بفعل مضارع، فهو خبر جملة فعلية في محل رفع."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "تظلُّ مصرُ منارةً للعلمِ والحضارةِ، فهي تحتضنُ المبدعينَ من أبنائِها، ولعلَّ الشبابَ يدركون قيمةَ العملِ؛ لأنَّ ذا الطموحِ يحققُ أحلامَه بالعزيمةِ.",
+        source: "القطعة 3 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "إعراب كلمة (ذا) في جملة (لأنَّ ذا الطموحِ يحققُ أحلامَه) هو:",
+        opts: ["اسم أنَّ منصوب بالألف", "خبر أنَّ مرفوع بالواو", "مضاف إليه مجرور بالياء", "فاعل مرفوع بالألف"],
+        a: 0,
+        exp: "(ذا) اسم أنَّ منصوب وعلامة نصبه الألف؛ لأنه من الأسماء الخمسة."
+      },
+
+      // القطعة 4 (تدريبية محاكية لنمط امتحانات 2025/2026)
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "التكنولوجيا سلاحٌ ذو حدينِ؛ فهي توفرُ لنا الحياةَ المريحةَ والوسائلَ الحديثةَ، ولكنَّها قد تبعدُنا عن الواقعِ، فكنْ حذراً في استخدامِها.",
+        source: "القطعة 4 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "إعراب كلمة (حذراً) في جملة (فكنْ حذراً في استخدامِها) هو:",
+        opts: ["اسم كن مرفوع بالضمة", "خبر كن منصوب بالفتحة", "نعت مجرور بالكسرة", "مضاف إليه مجرور"],
+        a: 1,
+        exp: "خبر الفعل الناسخ (كن) منصوب وعلامة نصبه الفتحة، واسمه ضمير مستتر تقديره (أنت)."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "التكنولوجيا سلاحٌ ذو حدينِ؛ فهي توفرُ لنا الحياةَ المريحةَ والوسائلَ الحديثةَ، ولكنَّها قد تبعدُنا عن الواقعِ، فكنْ حذراً في استخدامِها.",
+        source: "القطعة 4 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "اسم الحرف الناسخ (لكنَّ) في كلمة (ولكنَّها) هو:",
+        opts: ["الحياةَ", "الضمير المتصل (ها)", "ضمير مستتر", "الواقعِ"],
+        a: 1,
+        exp: "الضمير المتصل (ها) مبني في محل نصب اسم لكنَّ."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "التكنولوجيا سلاحٌ ذو حدينِ؛ فهي توفرُ لنا الحياةَ المريحةَ والوسائلَ الحديثةَ، ولكنَّها قد تبعدُنا عن الواقعِ، فكنْ حذراً في استخدامِها.",
+        source: "القطعة 4 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "علامة رفع الاسم من الأسماء الخمسة (ذو) في جملة (سلاحٌ ذو حدينِ) هي:",
+        opts: ["الضمة", "الألف", "الواو", "الياء"],
+        a: 2,
+        exp: "(ذو) نعت مرفوع وعلامة رفعه الواو؛ لأنه من الأسماء الخمسة."
+      },
+
+      // القطعة 5 (تدريبية محاكية لنمط امتحانات 2025/2026)
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "الناجحون أشخاصٌ يحترمون وقتَهم، لأنَّ الوقتَ ذو قيمةٍ عظيمةٍ، فالوقتُ ليس مالاً يُدَّخَرُ، فتجنبْ إضاعتَه.",
+        source: "القطعة 5 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "نوع خبر المبتدأ (الناجحون) في كلمة (أشخاصٌ) هو:",
+        opts: ["مفرد", "جملة اسمية", "جملة فعلية", "شبه جملة"],
+        a: 0,
+        exp: "(أشخاصٌ) كلمة واحدة اسم ليس بها ضمير رابط، فهي خبر مفرد."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "الناجحون أشخاصٌ يحترمون وقتَهم، لأنَّ الوقتَ ذو قيمةٍ عظيمةٍ، فالوقتُ ليس مالاً يُدَّخَرُ، فتجنبْ إضاعتَه.",
+        source: "القطعة 5 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "إعراب كلمة (ذو) في جملة (لأنَّ الوقتَ ذو قيمةٍ عظيمةٍ) هو:",
+        opts: ["اسم أنَّ منصوب بالألف", "خبر أنَّ مرفوع بالواو", "مبتدأ مرفوع بالواو", "مضاف إليه مجرور"],
+        a: 1,
+        exp: "(الوقتَ) اسم أنَّ منصوب، و(ذو) خبر أنَّ مرفوع وعلامة رفعه الواو؛ لأنه من الأسماء الخمسة."
+      },
+      {
+        t: "تحدي قطع الوزارة",
+        passage: "الناجحون أشخاصٌ يحترمون وقتَهم، لأنَّ الوقتَ ذو قيمةٍ عظيمةٍ، فالوقتُ ليس مالاً يُدَّخَرُ، فتجنبْ إضاعتَه.",
+        source: "القطعة 5 – قطعة تدريبية محاكية لنمط امتحانات 2025/2026",
+        q: "إعراب كلمة (مالاً) في جملة (فالوقتُ ليس مالاً يُدَّخَرُ) هو:",
+        opts: ["اسم ليس مرفوع", "خبر ليس منصوب بالفتحة", "مفعول به منصوب", "نعت منصوب"],
+        a: 1,
+        exp: "خبر الفعل الناسخ (ليس) منصوب وعلامة نصبه الفتحة، واسمه ضمير مستتر تقديره (هو)."
+      }
+    ];
+
+    function selectMode(mode) {
+      selectedMode = mode;
+      const pBtn = document.getElementById('modePractice');
+      const eBtn = document.getElementById('modeExam');
+      if (mode === 'practice') {
+        pBtn.className = 'p-4 rounded-2xl border-3 border-indigo-500 bg-indigo-50 text-right shadow-sm transition cursor-pointer';
+        eBtn.className = 'p-4 rounded-2xl border-3 border-slate-200 bg-slate-50 text-right shadow-sm transition cursor-pointer';
+      } else {
+        eBtn.className = 'p-4 rounded-2xl border-3 border-indigo-500 bg-indigo-50 text-right shadow-sm transition cursor-pointer';
+        pBtn.className = 'p-4 rounded-2xl border-3 border-slate-200 bg-slate-50 text-right shadow-sm transition cursor-pointer';
+      }
+    }
+
+    function showScreen(id) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goHome() {
+      showScreen('screenWelcome');
+    }
+
+    function confirmGoHome() {
+      showScreen('screenWelcome');
+    }
+
+    // Attempts Persistence
+    function getAttempts() {
+      try { return JSON.parse(safeGet('syntax_heroes_attempts', '[]')); } catch (e) { return []; }
+    }
+    function saveAttempts(arr) {
+      safeSet('syntax_heroes_attempts', JSON.stringify(arr));
+    }
+
+    // Set by the teacher after deploying the companion Apps Script.
+    const QUIZ_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwvVI5UJQoYXH6ubavtfLeqbPnp1rZeJYxpBqeuOrG3PgEB4g7omQsRPE4RjKFlqsIK/exec';
+
+    // Send completed attempts to the shared teacher endpoint from every student's device.
+    function syncToSheetsBackground(payload) {
+      const url = (QUIZ_ENDPOINT.startsWith('https://') ? QUIZ_ENDPOINT : safeGet('syntax_sheet_url', '')).trim();
+      if (!url) return false;
+      try {
+        fetch(url, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ action: 'save', attempt: payload })
+        }).catch(() => {});
+        return true;
+      } catch (e) { return false; }
+    }
+
+    // Start Quiz (Instant transition - zero network blocking)
+    function startQuiz() {
+      const nameEl = document.getElementById('studentName');
+      const errEl = document.getElementById('welcomeError');
+      const name = (nameEl.value || '').trim();
+      const sClass = (document.getElementById('studentClass').value || 'السادس الابتدائي').trim();
+
+      if (!name) {
+        errEl.classList.remove('hidden');
+        errEl.textContent = '⚠️ من فضلك اكتب اسم الطالب أولاً لتبدأ المغامرة!';
+        nameEl.focus();
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      currentSessionId = 'S_' + Date.now();
+      currentIndex = 0;
+      score = 0;
+      firstTryFailed = false;
+      answersLog = [];
+      quizQuestions = [...bank];
+
+      const record = {
+        id: currentSessionId,
+        name: name,
+        sClass: sClass,
+        mode: selectedMode === 'practice' ? 'تدريب' : 'تقييم نهائي',
+        status: 'بدأ',
+        score: 0,
+        total: quizQuestions.length,
+        percent: 0,
+        startedAt: new Date().toLocaleString('ar-EG')
+      };
+
+      const attempts = getAttempts();
+      attempts.unshift(record);
+      saveAttempts(attempts);
+
+      showScreen('screenQuiz');
+      renderQuestion();
+      playTone(523.25, 0.14);
+    }
+
+    function renderQuestion() {
+      const q = quizQuestions[currentIndex];
+      firstTryFailed = false;
+      firstTryAnswer = null;
+
+      document.getElementById('qCounter').textContent = `سؤال ${currentIndex + 1} من ${quizQuestions.length}`;
+      document.getElementById('qTopic').textContent = q.t;
+      document.getElementById('qScore').textContent = `النقاط: ${score}`;
+      document.getElementById('progressBar').style.width = ((currentIndex / quizQuestions.length) * 100) + '%';
+
+      const passageEl = document.getElementById('passageContainer');
+      if (q.passage) {
+        passageEl.classList.remove('hidden');
+        passageEl.innerHTML = `📖 <strong class="text-amber-900">اقرأ الفقرة ثم أجب:</strong><br>${q.passage}<div class="text-xs font-extrabold text-amber-800 mt-2">المصدر: ${q.source || ''}</div>`;
+      } else {
+        passageEl.classList.add('hidden');
+      }
+
+      document.getElementById('questionText').textContent = q.q;
+      const optsEl = document.getElementById('optionsContainer');
+      optsEl.innerHTML = '';
+
+      q.opts.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn';
+        btn.textContent = opt;
+        btn.onclick = () => checkAnswer(idx, btn);
+        optsEl.appendChild(btn);
+      });
+
+      const fb = document.getElementById('feedbackBox');
+      fb.classList.add('hidden');
+      document.getElementById('nextBtn').classList.add('hidden');
+    }
+
+    function checkAnswer(selectedIdx, btn) {
+      const q = quizQuestions[currentIndex];
+      const fb = document.getElementById('feedbackBox');
+      const allBtns = document.querySelectorAll('.option-btn');
+
+      if (selectedIdx === q.a) {
+        btn.classList.add('correct');
+        allBtns.forEach(b => b.disabled = true);
+        if (!firstTryFailed) score++;
+        document.getElementById('qScore').textContent = `النقاط: ${score}`;
+        fb.className = 'rounded-2xl p-4 border-2 font-bold text-sm sm:text-base mb-4 bg-emerald-50 border-emerald-400 text-emerald-900';
+        fb.innerHTML = `🎉 إجابة رائعة وصحيحة!<br><span class="text-xs sm:text-sm font-semibold">${q.exp}</span>`;
+        fb.classList.remove('hidden');
+        answersLog.push({ t: q.t, q: q.q, correct: q.opts[q.a], user: firstTryFailed ? firstTryAnswer : q.opts[selectedIdx], finalUser: q.opts[selectedIdx], firstTryWrong: firstTryFailed, ok: !firstTryFailed, exp: q.exp });
+        launchConfetti();
+        playTone(659.25, 0.2);
+        document.getElementById('nextBtn').classList.remove('hidden');
+      } else {
+        btn.classList.add('wrong');
+        if (selectedMode === 'practice' && !firstTryFailed) {
+          firstTryFailed = true;
+          firstTryAnswer = q.opts[selectedIdx];
+          btn.disabled = true;
+          fb.className = 'rounded-2xl p-4 border-2 font-bold text-sm sm:text-base mb-4 bg-amber-50 border-amber-400 text-amber-900';
+          fb.innerHTML = `💡 محاولة جميلة! لديك فرصة ثانية (تلميح: ${q.exp.slice(0, 48)}...)`;
+          fb.classList.remove('hidden');
+          playTone(260, 0.2);
+        } else {
+          allBtns.forEach(b => b.disabled = true);
+          allBtns[q.a].classList.add('correct');
+          fb.className = 'rounded-2xl p-4 border-2 font-bold text-sm sm:text-base mb-4 bg-red-50 border-red-400 text-red-900';
+          fb.innerHTML = `❌ الإجابة الصحيحة هي: <strong>${q.opts[q.a]}</strong><br><span class="text-xs sm:text-sm font-semibold">${q.exp}</span>`;
+          fb.classList.remove('hidden');
+          answersLog.push({ t: q.t, q: q.q, correct: q.opts[q.a], user: firstTryFailed ? firstTryAnswer : q.opts[selectedIdx], finalUser: q.opts[selectedIdx], firstTryWrong: firstTryFailed, ok: false, exp: q.exp });
+          playTone(220, 0.25);
+          document.getElementById('nextBtn').classList.remove('hidden');
+        }
+      }
+    }
+
+    function nextQuestion() {
+      currentIndex++;
+      if (currentIndex < quizQuestions.length) {
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      const total = quizQuestions.length;
+      const percent = Math.round((score / total) * 100);
+      let grade = 'مقبول';
+      if (percent >= 90) grade = 'ممتاز ⭐';
+      else if (percent >= 80) grade = 'جيد جداً';
+      else if (percent >= 65) grade = 'جيد';
+
+      const name = (document.getElementById('studentName').value || '').trim();
+      const sClass = (document.getElementById('studentClass').value || 'السادس الابتدائي').trim();
+      const nowStr = new Date().toLocaleString('ar-EG');
+
+      const attempts = getAttempts();
+      const idx = attempts.findIndex(a => a.id === currentSessionId);
+      const updated = {
+        id: currentSessionId,
+        name: name,
+        sClass: sClass,
+        mode: selectedMode === 'practice' ? 'تدريب' : 'تقييم نهائي',
+        status: 'أكمل',
+        score: score,
+        total: total,
+        percent: percent,
+        errorsByTopic: answersLog.reduce((acc, item) => {
+          if (!item.ok) acc[item.t] = (acc[item.t] || 0) + 1;
+          return acc;
+        }, {}),
+        startedAt: idx >= 0 ? attempts[idx].startedAt : nowStr,
+        finishedAt: nowStr,
+        answers: answersLog.map((item, i) => ({ number: i + 1, topic: item.t, question: item.q, firstAnswer: item.user, finalAnswer: item.finalUser || item.user, correctAnswer: item.correct, correct: item.ok, firstTryWrong: !!item.firstTryWrong, explanation: item.exp }))
+      };
+      if (idx >= 0) attempts[idx] = updated;
+      else attempts.unshift(updated);
+      saveAttempts(attempts);
+
+      const hasSheet = QUIZ_ENDPOINT.startsWith('https://') || Boolean(safeGet('syntax_sheet_url', '').trim());
+      if (hasSheet) syncToSheetsBackground(updated);
+
+      document.getElementById('resScore').textContent = `${score} / ${total}`;
+      document.getElementById('resPercent').textContent = `${percent}%`;
+      document.getElementById('resGrade').textContent = grade;
+      document.getElementById('resSync').textContent = hasSheet ? 'جاري إرسال النتيجة إلى سجل المعلمة' : 'حُفظت على هذا الجهاز فقط';
+
+      document.getElementById('certName').textContent = name;
+      document.getElementById('certClass').textContent = sClass;
+      document.getElementById('certScore').textContent = `${score} / ${total}`;
+      document.getElementById('certPercent').textContent = `${percent}%`;
+      document.getElementById('certGrade').textContent = grade;
+      document.getElementById('certDate').textContent = new Date().toLocaleDateString('ar-EG');
+
+      const rev = document.getElementById('reviewContainer');
+      rev.innerHTML = answersLog.map((item, i) => `
+        <div class="pt-3">
+          <div class="font-black text-slate-800">${i + 1}. ${item.q}</div>
+          <div class="text-xs font-extrabold mt-1 ${item.ok ? 'text-emerald-700' : 'text-red-700'}">
+            ${item.ok ? (item.firstTryWrong ? '⚠️ أخطأت أولاً ثم صححت إجابتك' : '✅ إجابة صحيحة') : '❌ إجابتك: ' + item.user} ${item.firstTryWrong ? '<br>إجابتك النهائية: ' + (item.finalUser || '') : ''} &nbsp;|&nbsp; الإجابة النموذجية: <strong class="text-slate-900">${item.correct}</strong>
+          </div>
+          <div class="text-xs font-semibold text-slate-600 mt-1">${item.exp}</div>
+        </div>
+      `).join('');
+
+      launchConfetti();
+      showScreen('screenResult');
+    }
+
+    // Teacher dashboard is hosted separately by Google Apps Script so students
+    // cannot unlock teacher results by inspecting or guessing a client-side PIN.
+    function openTeacherLogin() {
+      document.getElementById('teacherLoginErr').textContent = '';
+      document.getElementById('teacherPassInput').value = QUIZ_ENDPOINT.startsWith('https://') ? QUIZ_ENDPOINT : safeGet('syntax_sheet_url', '');
+      document.getElementById('teacherModal').classList.remove('hidden');
+    }
+    function closeTeacherLogin() {
+      document.getElementById('teacherModal').classList.add('hidden');
+    }
+    function verifyTeacherLogin() {
+      const url = (document.getElementById('teacherPassInput').value || '').trim();
+      if (!/^https:\/\/script\.google\.com\/macros\/s\/[^\s]+\/exec(?:\?.*)?$/.test(url)) {
+        document.getElementById('teacherLoginErr').textContent = 'من فضلك أدخلي رابط Web App الصحيح الذي ينتهي بـ /exec.';
+        return;
+      }
+      safeSet('syntax_sheet_url', url.split('?')[0]);
+      closeTeacherLogin();
+      window.open(url.split('?')[0] + '?view=admin', '_blank', 'noopener');
+    }
+
+    function renderTeacherStats() {
+      const arr = getAttempts();
+      const total = arr.length;
+      const done = arr.filter(a => a.status === 'أكمل');
+      const incomplete = total - done.length;
+      const avg = done.length ? Math.round(done.reduce((s, a) => s + (a.percent || 0), 0) / done.length) : 0;
+      const max = done.length ? Math.max(...done.map(a => a.percent || 0)) : 0;
+      const min = done.length ? Math.min(...done.map(a => a.percent || 0)) : 0;
+
+      document.getElementById('teacherStats').innerHTML = `
+        <div class="bg-sky-50 border border-sky-200 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-sky-900">${total}</div><div class="text-xs font-bold text-sky-700">إجمالي الدخول</div></div>
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-emerald-900">${done.length}</div><div class="text-xs font-bold text-emerald-700">أكملوا</div></div>
+        <div class="bg-rose-50 border border-rose-200 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-rose-900">${incomplete}</div><div class="text-xs font-bold text-rose-700">لم يكملوا</div></div>
+        <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-3 text-center"><div class="text-2xl font-black text-indigo-900">${avg}%</div><div class="text-xs font-bold text-indigo-700">متوسط النجاح</div></div>
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3 text-center"><div class="text-lg font-black text-amber-900">${max}% / ${min}%</div><div class="text-xs font-bold text-amber-700">أعلى / أقل</div></div>
+      `;
+
+      const topicCounts = {};
+      done.forEach(a => {
+        if (a.errorsByTopic) {
+          Object.keys(a.errorsByTopic).forEach(t => {
+            topicCounts[t] = (topicCounts[t] || 0) + a.errorsByTopic[t];
+          });
+        }
+      });
+      const topics = ["النكرة والمعرفة", "أنواع المعارف", "الأسماء الخمسة", "أنواع الخبر", "كان وأخواتها", "إن وأخواتها", "تحدي قطع الوزارة"];
+      const maxErr = Math.max(1, ...Object.values(topicCounts));
+      document.getElementById('topicErrorBars').innerHTML = topics.map(t => {
+        const count = topicCounts[t] || 0;
+        const pct = Math.round((count / maxErr) * 100);
+        return `
+          <div class="flex items-center gap-2">
+            <span class="w-36 truncate text-slate-700">${t}</span>
+            <div class="flex-1 h-3 bg-slate-200 rounded-full overflow-hidden">
+              <div class="h-full bg-rose-500 rounded-full transition-all" style="width:${pct}%"></div>
+            </div>
+            <span class="w-16 text-left text-rose-700">${count} خطأ</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderTeacherTable() {
+      const q = (document.getElementById('teacherSearch').value || '').trim().toLowerCase();
+      const arr = getAttempts().filter(a => (a.name || '').toLowerCase().includes(q));
+      const tbody = document.getElementById('teacherTableBody');
+      if (!arr.length) {
+        tbody.innerHTML = '<tr><td colspan="7" class="p-4 text-center text-slate-500">لا توجد محاولات مسجلة بعد.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = arr.map(a => `
+        <tr class="hover:bg-slate-50">
+          <td class="p-3">${a.name}</td>
+          <td class="p-3">${a.sClass}</td>
+          <td class="p-3">${a.mode}</td>
+          <td class="p-3">${a.status}</td>
+          <td class="p-3">${a.score}/${a.total}</td>
+          <td class="p-3">${a.percent}%</td>
+          <td class="p-3 text-xs">${a.startedAt || ''}</td>
+        </tr>
+      `).join('');
+    }
+
+    function saveSheetUrl() {
+      const url = (document.getElementById('sheetUrlInput').value || '').trim();
+      safeSet('syntax_sheet_url', url);
+      document.getElementById('sheetSavedMsg').textContent = url
+        ? '✅ تم حفظ رابط Google Sheets بنجاح للمزامنة في الخلفية.'
+        : 'ℹ️ تم مسح الرابط.';
+    }
+
+    function exportCSV() {
+      const arr = getAttempts();
+      let csv = '\uFEFFاسم الطالب,الصف,الوضع,الحالة,الدرجة,النسبة,وقت الدخول,وقت الانتهاء\n';
+      arr.forEach(a => {
+        csv += `"${a.name}","${a.sClass}","${a.mode}","${a.status}","${a.score}/${a.total}","${a.percent}%","${a.startedAt || ''}","${a.finishedAt || ''}"\n`;
+      });
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'نتائج_أبطال_النحو.csv';
+      link.click();
+    }
+  </script>
+</body>
+</html>
